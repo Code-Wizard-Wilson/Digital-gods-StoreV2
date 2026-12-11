@@ -1,3 +1,4 @@
+import os
 from telebot import TeleBot, types
 import hashlib
 from urllib.parse import urlencode
@@ -42,7 +43,7 @@ def process_payment2(bot, call, order_number):
         merchant_id = '70718908-23ad-435f-8ffa-71f4077b7145' # ID Вашего магазина
         amount = 1199 # Сумма к оплате
         currency = 'RUB' # Валюта заказа
-        secret = '676986ec4af15551af7a79fc6cc6a4a2' # Секретный ключ №1 из настроек магазина
+        secret = os.environ["AAIO_SIGNING_SECRET"] # Секретный ключ №1 из настроек магазина
         desc = 'Discord Nitro' # Описание заказа
         lang = 'ru' # Язык формы
 
@@ -74,7 +75,7 @@ def process_payment3(bot, call, order_number):
         merchant_id = '70718908-23ad-435f-8ffa-71f4077b7145' # ID Вашего магазина
         amount = 399 # Сумма к оплате
         currency = 'RUB' # Валюта заказа
-        secret = '676986ec4af15551af7a79fc6cc6a4a2' # Секретный ключ №1 из настроек магазина
+        secret = os.environ["AAIO_SIGNING_SECRET"] # Секретный ключ №1 из настроек магазина
         desc = 'Discord Nitro' # Описание заказа
         lang = 'ru' # Язык формы
 
@@ -106,7 +107,7 @@ def process_payment4(bot, call, order_number):
         merchant_id = '70718908-23ad-435f-8ffa-71f4077b7145' # ID Вашего магазина
         amount = 2999 # Сумма к оплате
         currency = 'RUB' # Валюта заказа
-        secret = '676986ec4af15551af7a79fc6cc6a4a2' # Секретный ключ №1 из настроек магазина
+        secret = os.environ["AAIO_SIGNING_SECRET"] # Секретный ключ №1 из настроек магазина
         desc = 'Discord Nitro' # Описание заказа
         lang = 'ru' # Язык формы
 
@@ -137,7 +138,7 @@ def tg_pay(bot, call):
         merchant_id = '70718908-23ad-435f-8ffa-71f4077b7145' # ID Вашего магазина
         amount = 275 # Сумма к оплате
         currency = 'RUB' # Валюта заказа
-        secret = '676986ec4af15551af7a79fc6cc6a4a2' # Секретный ключ №1 из настроек магазина
+        secret = os.environ["AAIO_SIGNING_SECRET"] # Секретный ключ №1 из настроек магазина
         desc = 'Telegram Premium' # Описание заказа
         lang = 'ru' # Язык формы
 
@@ -167,7 +168,7 @@ def spotik(bot, call):
         merchant_id = '70718908-23ad-435f-8ffa-71f4077b7145' # ID Вашего магазина
         amount = 249 # Сумма к оплате
         currency = 'RUB' # Валюта заказа
-        secret = '676986ec4af15551af7a79fc6cc6a4a2' # Секретный ключ №1 из настроек магазина
+        secret = os.environ["AAIO_SIGNING_SECRET"] # Секретный ключ №1 из настроек магазина
         desc = 'Spotify' # Описание заказа
         lang = 'ru' # Язык формы
 
